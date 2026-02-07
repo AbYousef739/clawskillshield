@@ -16,8 +16,8 @@ requires-python = ">=3.8"
 keywords = ["openclaw", "security", "scanner", "clawhub", "ai-agents", "moltbots"]
 
 [project.urls]
-Homepage = "https://github.com/abyousef73/clawskillshield"
-Repository = "https://github.com/abyousef73/clawskillshield"
+Homepage = "https://github.com/AbYousef739/clawskillshield"
+Repository = "https://github.com/AbYousef739/clawskillshield"
 
 [project.scripts]
 clawskillshield = "clawskillshield.skill:run_cli"
